@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Sassi Backgammon</title>
+<link rel="icon" href="icon.png">
+<style>
+  body { margin: 0; background: #1a3025; color: #faf8f3; font: 16px/1.55 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 22px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  header img { width: 52px; height: 52px; border-radius: 12px; }
+  h1 { font: 600 28px/1.2 Georgia, serif; color: #e9c27a; margin: 0; }
+  h2 { font-size: 17px; margin: 30px 0 6px; }
+  p, li { color: #c9d3c8; }
+  small { color: #c9d3c8; }
+  a { color: #e9c27a; }
+  ul { padding-left: 20px; }
+  nav { margin-top: 40px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><div><h1>Privacy</h1><small>Sassi Backgammon · 19 December 2026</small></div></header>
+
+  <p>Sassi Backgammon is built to know as little about you as it can. There are no adverts, no analytics and no tracking, and nothing is sold or shared for marketing.</p>
+
+  <h2>If you play without an account</h2>
+  <p>Your settings, statistics and past games are kept on your phone only, and are removed when you delete the app. When you do the daily position, the app adds one to an anonymous count of how many players tried it that day and how many found the best move; nothing in that count says who you are.</p>
+
+  <h2>If you create an account</h2>
+  <p>An account is optional and needs no email address, phone number or password. The server keeps:</p>
+  <ul>
+    <li>the player name you choose, which other players can see;</li>
+    <li>a random account number made for your device;</li>
+    <li>your rating, how many rated games you have played and won, and the results of those games;</li>
+    <li>your points in this week's league, the day you last did the daily position and your run of days;</li>
+    <li>the players you have added as friends, and the run of days you share with each;</li>
+    <li>a scrambled copy of your recovery code, if you ask for one, so the code itself cannot be read back;</li>
+    <li>for a few minutes at a time, the fact that you are looking for an opponent or have challenged somebody.</li>
+  </ul>
+  <p>Your name, rating, results and league points appear on the leaderboard, in the league and on your player card, and your friends see whether you have done today's position. The server is run on Supabase, which stores this for the app and, like any web service, sees the internet address a request comes from.</p>
+
+  <h2>Online games</h2>
+  <p>While an online game is being played, its moves, the two player names, the set phrases players send each other and each player's rating of play for the game pass through a public message service (EMQX, HiveMQ or Mosquitto) under a game code. The service may keep the last position of a game for a while afterwards. Do not put anything private in a player name.</p>
+
+  <h2>Reporting and blocking</h2>
+  <p>You can report a player's name as offensive. The server notes who reported which name; when several players report the same name it is replaced with a plain one and the reports are cleared. Blocking a player is kept on your phone only.</p>
+
+  <h2>Reminders</h2>
+  <p>If you turn on the daily reminder, it is scheduled on your phone. Nothing is sent from a server.</p>
+
+  <h2>Deleting your account</h2>
+  <p>Open Settings, then Delete account. Your name, rating, league points, friends, recovery code and place on the leaderboard are removed at once and for good. Results of games you played stay in other players' records without your name.</p>
+
+  <h2>Children</h2>
+  <p>The app does not ask for anybody's age or any personal details.</p>
+
+  <h2>Questions</h2>
+  <p>Ask on <a href="https://github.com/ldsassi4/sassi-backgammon/issues">the support page</a>. If this policy changes, the date at the top changes with it.</p>
+  <nav><a href="./">Support</a></nav>
+</main>
+</body>
+</html>
